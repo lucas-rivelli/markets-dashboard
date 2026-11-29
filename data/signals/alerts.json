@@ -2,6 +2,52 @@
   "schema_version": 1,
   "alerts": [
     {
+      "id": "7ceb9c2e66c7832a",
+      "ticker": "DKNG",
+      "rule": "DIVERGENCE_SHORT",
+      "ruleLabel": "Bearish divergence (research down, price leading)",
+      "flag": "SHORT",
+      "firedAt": "2026-11-29T02:35:12.172Z",
+      "firedDate": "2026-11-29",
+      "metrics": {
+        "mentionsRecent": 1,
+        "spikeRatio": 1.429,
+        "sentRecent": -0.45,
+        "sentShift": 0.119,
+        "retRecent": 0.1171,
+        "excessRecent": 0.0781,
+        "score": -0.3119
+      },
+      "topItems": [
+        "https://finance.yahoo.com/markets/stocks/articles/outlook-cut-might-change-case-001554237.html?.tsrc=rss",
+        "https://finance.yahoo.com/markets/stocks/articles/draftkings-predictions-bet-bulls-reeling-143010643.html?.tsrc=rss",
+        "https://www.barchart.com/story/news/8742534/analysts-are-turning-bearish-on-draftkings-stock-here-s-why?.tsrc=rss"
+      ]
+    },
+    {
+      "id": "ab0528f90cb98978",
+      "ticker": "DELL",
+      "rule": "BULLISH_SHIFT",
+      "ruleLabel": "Bullish sentiment shift",
+      "flag": "LONG",
+      "firedAt": "2026-11-29T02:35:12.167Z",
+      "firedDate": "2026-11-29",
+      "metrics": {
+        "mentionsRecent": 2,
+        "spikeRatio": 0.857,
+        "sentRecent": 0.323,
+        "sentShift": 0.314,
+        "retRecent": 0.0685,
+        "excessRecent": 0.0295,
+        "score": 0.3549
+      },
+      "topItems": [
+        "https://finance.yahoo.com/video/anthropic-falls-below-ipo-price-as-nvidia-gives-back-gains-214558309.html?.tsrc=rss",
+        "https://finance.yahoo.com/markets/stocks/articles/dell-technologies-stocks-fall-7-174249169.html?.tsrc=rss",
+        "https://www.usatoday.com/story/news/state/texas/2026/11/21/heb-leads-southwest-dell-tesla-in-texas-company-ranking/92879701007/?.tsrc=rss"
+      ]
+    },
+    {
       "id": "8c171d91564750a9",
       "ticker": "DKNG",
       "rule": "DIVERGENCE_SHORT",
