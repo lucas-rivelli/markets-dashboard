@@ -2,6 +2,167 @@
   "schema_version": 1,
   "alerts": [
     {
+      "id": "95996805dbf5adab",
+      "ticker": "DKNG",
+      "rule": "DIVERGENCE_SHORT",
+      "ruleLabel": "Bearish divergence (research down, price leading)",
+      "flag": "SHORT",
+      "firedAt": "2026-11-30T01:16:28.761Z",
+      "firedDate": "2026-11-30",
+      "metrics": {
+        "mentionsRecent": 1,
+        "spikeRatio": 1.429,
+        "sentRecent": -0.45,
+        "sentShift": 0.119,
+        "retRecent": 0.1199,
+        "excessRecent": 0.1277,
+        "score": -0.3119
+      },
+      "topItems": [
+        "https://finance.yahoo.com/markets/stocks/articles/outlook-cut-might-change-case-001554237.html?.tsrc=rss",
+        "https://finance.yahoo.com/markets/stocks/articles/draftkings-predictions-bet-bulls-reeling-143010643.html?.tsrc=rss",
+        "https://www.barchart.com/story/news/8742534/analysts-are-turning-bearish-on-draftkings-stock-here-s-why?.tsrc=rss"
+      ]
+    },
+    {
+      "id": "eaf5ee19cf4a1d32",
+      "ticker": "HPE",
+      "rule": "DIVERGENCE_LONG",
+      "ruleLabel": "Bullish divergence (research up, price lagging)",
+      "flag": "LONG",
+      "firedAt": "2026-11-30T01:16:28.757Z",
+      "firedDate": "2026-11-30",
+      "metrics": {
+        "mentionsRecent": 1,
+        "spikeRatio": 2,
+        "sentRecent": 0.4,
+        "sentShift": 0.05,
+        "retRecent": -0.1499,
+        "excessRecent": -0.1422,
+        "score": 0.2773
+      },
+      "topItems": [
+        "https://www.marketbeat.com/instant-alerts/transcript-hewlett-packard-enterprise-q4-earnings-call-highlights-2026-11-23/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+        "https://finance.yahoo.com/markets/stocks/articles/hpes-q4-earnings-likely-reflect-142300207.html?.tsrc=rss",
+        "https://finance.yahoo.com/technology/ai/articles/does-hewlett-packard-enterprise-hpe-030945349.html?.tsrc=rss"
+      ]
+    },
+    {
+      "id": "0e440b96f9cba77d",
+      "ticker": "DELL",
+      "rule": "DIVERGENCE_LONG",
+      "ruleLabel": "Bullish divergence (research up, price lagging)",
+      "flag": "LONG",
+      "firedAt": "2026-11-30T01:16:28.754Z",
+      "firedDate": "2026-11-30",
+      "metrics": {
+        "mentionsRecent": 2,
+        "spikeRatio": 0.857,
+        "sentRecent": 0.323,
+        "sentShift": 0.314,
+        "retRecent": -0.113,
+        "excessRecent": -0.1053,
+        "score": 0.3549
+      },
+      "topItems": [
+        "https://finance.yahoo.com/video/anthropic-falls-below-ipo-price-as-nvidia-gives-back-gains-214558309.html?.tsrc=rss",
+        "https://finance.yahoo.com/markets/stocks/articles/dell-technologies-stocks-fall-7-174249169.html?.tsrc=rss",
+        "https://www.usatoday.com/story/news/state/texas/2026/11/21/heb-leads-southwest-dell-tesla-in-texas-company-ranking/92879701007/?.tsrc=rss"
+      ]
+    },
+    {
+      "id": "6fc11ab73038c904",
+      "ticker": "DELL",
+      "rule": "BULLISH_SHIFT",
+      "ruleLabel": "Bullish sentiment shift",
+      "flag": "LONG",
+      "firedAt": "2026-11-30T01:16:28.751Z",
+      "firedDate": "2026-11-30",
+      "metrics": {
+        "mentionsRecent": 2,
+        "spikeRatio": 0.857,
+        "sentRecent": 0.323,
+        "sentShift": 0.314,
+        "retRecent": -0.113,
+        "excessRecent": -0.1053,
+        "score": 0.3549
+      },
+      "topItems": [
+        "https://finance.yahoo.com/video/anthropic-falls-below-ipo-price-as-nvidia-gives-back-gains-214558309.html?.tsrc=rss",
+        "https://finance.yahoo.com/markets/stocks/articles/dell-technologies-stocks-fall-7-174249169.html?.tsrc=rss",
+        "https://www.usatoday.com/story/news/state/texas/2026/11/21/heb-leads-southwest-dell-tesla-in-texas-company-ranking/92879701007/?.tsrc=rss"
+      ]
+    },
+    {
+      "id": "cbe73795e252391e",
+      "ticker": "APLD",
+      "rule": "DIVERGENCE_LONG",
+      "ruleLabel": "Bullish divergence (research up, price lagging)",
+      "flag": "LONG",
+      "firedAt": "2026-11-30T01:16:28.748Z",
+      "firedDate": "2026-11-30",
+      "metrics": {
+        "mentionsRecent": 1,
+        "spikeRatio": 1.429,
+        "sentRecent": 0.6,
+        "sentShift": 0.367,
+        "retRecent": -0.1107,
+        "excessRecent": -0.103,
+        "score": 0.4159
+      },
+      "topItems": [
+        "https://www.tikr.com/blog/the-bank-of-nvidia-is-back-applied-digital-is-the-real-winner?ref=yahoofinance&tlnk=yf-261125-ppwv3gxj&.tsrc=rss",
+        "https://finance.yahoo.com/markets/stocks/articles/applied-digital-apld-could-71-011156493.html?.tsrc=rss",
+        "https://247wallst.com/investing/2026/11/02/applied-digital-slumps-8-as-ceo-says-800-mw-still-needs-financing-nebius-and-coreweave-fall-6/?.tsrc=rss"
+      ]
+    },
+    {
+      "id": "182f57dcf82d84cb",
+      "ticker": "CEG",
+      "rule": "DIVERGENCE_LONG",
+      "ruleLabel": "Bullish divergence (research up, price lagging)",
+      "flag": "LONG",
+      "firedAt": "2026-11-30T01:16:28.743Z",
+      "firedDate": "2026-11-30",
+      "metrics": {
+        "mentionsRecent": 1,
+        "spikeRatio": 0.126,
+        "sentRecent": 0.7,
+        "sentShift": 0.403,
+        "retRecent": -0.0653,
+        "excessRecent": -0.0576,
+        "score": 0.4852
+      },
+      "topItems": [
+        "https://finance.yahoo.com/markets/stocks/articles/3-reasons-why-constellation-energy-164502937.html?.tsrc=rss",
+        "https://www.tikr.com/blog/45-upside-for-constellation-energy-barclays-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261120-x635426w&.tsrc=rss",
+        "https://finance.yahoo.com/markets/stocks/articles/constellation-energy-ceg-following-earnings-201045909.html?.tsrc=rss"
+      ]
+    },
+    {
+      "id": "c89922fc184dd9b2",
+      "ticker": "TSM",
+      "rule": "DIVERGENCE_LONG",
+      "ruleLabel": "Bullish divergence (research up, price lagging)",
+      "flag": "LONG",
+      "firedAt": "2026-11-30T01:16:28.738Z",
+      "firedDate": "2026-11-30",
+      "metrics": {
+        "mentionsRecent": 3,
+        "spikeRatio": 0.28,
+        "sentRecent": 0.385,
+        "sentShift": 0.044,
+        "retRecent": -0.0585,
+        "excessRecent": -0.0507,
+        "score": 0.5332
+      },
+      "topItems": [
+        "https://finance.yahoo.com/markets/stocks/articles/taiwan-semiconductor-stocks-fall-2-165022272.html?.tsrc=rss",
+        "https://finance.yahoo.com/video/emqq-global-emerging-markets-ai-163006226.html?.tsrc=rss",
+        "https://beincrypto.com/taiwan-stocks-jump-huang-nvidia-return/?.tsrc=rss"
+      ]
+    },
+    {
       "id": "7ceb9c2e66c7832a",
       "ticker": "DKNG",
       "rule": "DIVERGENCE_SHORT",
