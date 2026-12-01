@@ -1,49 +1,17 @@
 {
-  "generatedAt": "2026-11-30T23:35:45.925Z",
+  "generatedAt": "2026-12-01T13:46:53.576Z",
   "label": "Small-sample, in-sample check — not a backtest of a tradable strategy. No costs, no position sizing; mention history only exists where feeds published.",
   "replayFrom": "2024-10-21",
-  "replayTo": "2026-11-25",
+  "replayTo": "2026-11-30",
   "windowDays": 37,
   "events": [
-    {
-      "date": "2026-10-28",
-      "ticker": "CCJ",
-      "rule": "MENTION_SPIKE",
-      "flag": "WATCH",
-      "fwd5": -0.1379166752740687,
-      "fwd20": -0.19385878469231965
-    },
-    {
-      "date": "2026-10-29",
-      "ticker": "MU",
-      "rule": "BULLISH_SHIFT",
-      "flag": "LONG",
-      "fwd5": -0.25017001878932177,
-      "fwd20": null
-    },
-    {
-      "date": "2026-10-29",
-      "ticker": "ANET",
-      "rule": "BULLISH_SHIFT",
-      "flag": "LONG",
-      "fwd5": -0.08877294370706834,
-      "fwd20": null
-    },
-    {
-      "date": "2026-10-29",
-      "ticker": "CVX",
-      "rule": "BEARISH_SHIFT",
-      "flag": "SHORT",
-      "fwd5": -0.032796968982450325,
-      "fwd20": null
-    },
     {
       "date": "2026-10-29",
       "ticker": "NI",
       "rule": "MENTION_SPIKE",
       "flag": "WATCH",
       "fwd5": 0.040332686008191954,
-      "fwd20": null
+      "fwd20": 0.06339890429134165
     },
     {
       "date": "2026-10-29",
@@ -51,7 +19,7 @@
       "rule": "MENTION_SPIKE",
       "flag": "WATCH",
       "fwd5": -0.39843502304793443,
-      "fwd20": null
+      "fwd20": -0.386990610342288
     },
     {
       "date": "2026-10-29",
@@ -59,7 +27,7 @@
       "rule": "MENTION_SPIKE",
       "flag": "WATCH",
       "fwd5": -0.11953739168422362,
-      "fwd20": null
+      "fwd20": -0.148097138883031
     },
     {
       "date": "2026-10-29",
@@ -67,7 +35,7 @@
       "rule": "MENTION_SPIKE",
       "flag": "WATCH",
       "fwd5": -0.25287366839528935,
-      "fwd20": null
+      "fwd20": -0.42651044148392603
     },
     {
       "date": "2026-10-29",
@@ -75,7 +43,7 @@
       "rule": "MENTION_SPIKE",
       "flag": "WATCH",
       "fwd5": 0.051428720188224974,
-      "fwd20": null
+      "fwd20": 0.019105356417800867
     },
     {
       "date": "2026-10-29",
@@ -83,7 +51,7 @@
       "rule": "MENTION_SPIKE",
       "flag": "WATCH",
       "fwd5": 0.061014105617311354,
-      "fwd20": null
+      "fwd20": 0.05091585390353448
     },
     {
       "date": "2026-10-29",
@@ -91,7 +59,7 @@
       "rule": "MENTION_SPIKE",
       "flag": "WATCH",
       "fwd5": 0.0591669067465691,
-      "fwd20": null
+      "fwd20": 0.06192297183129436
     },
     {
       "date": "2026-10-29",
@@ -99,7 +67,7 @@
       "rule": "MENTION_SPIKE",
       "flag": "WATCH",
       "fwd5": 0.052399725114337214,
-      "fwd20": null
+      "fwd20": -0.008668134814803663
     },
     {
       "date": "2026-10-29",
@@ -107,7 +75,7 @@
       "rule": "MENTION_SPIKE",
       "flag": "WATCH",
       "fwd5": 0.10062088505213607,
-      "fwd20": null
+      "fwd20": 0.15132241981285288
     },
     {
       "date": "2026-10-29",
@@ -115,7 +83,7 @@
       "rule": "DIVERGENCE_SHORT",
       "flag": "SHORT",
       "fwd5": -0.21456426401445639,
-      "fwd20": null
+      "fwd20": -0.3588191237926083
     },
     {
       "date": "2026-10-29",
@@ -123,7 +91,7 @@
       "rule": "DIVERGENCE_SHORT",
       "flag": "SHORT",
       "fwd5": -0.14313798229919095,
-      "fwd20": null
+      "fwd20": -0.15545328555477633
     },
     {
       "date": "2026-10-30",
@@ -131,7 +99,7 @@
       "rule": "DIVERGENCE_LONG",
       "flag": "LONG",
       "fwd5": -0.10185651524785932,
-      "fwd20": null
+      "fwd20": -0.05521383378540612
     },
     {
       "date": "2026-10-30",
@@ -139,7 +107,7 @@
       "rule": "MENTION_SPIKE",
       "flag": "WATCH",
       "fwd5": 0.1462772431031264,
-      "fwd20": null
+      "fwd20": 0.03674885156574281
     },
     {
       "date": "2026-10-30",
@@ -147,7 +115,7 @@
       "rule": "BULLISH_SHIFT",
       "flag": "LONG",
       "fwd5": -0.25402524108596136,
-      "fwd20": null
+      "fwd20": -0.23189730557864563
     },
     {
       "date": "2026-10-30",
@@ -155,7 +123,7 @@
       "rule": "DIVERGENCE_LONG",
       "flag": "LONG",
       "fwd5": -0.25402524108596136,
-      "fwd20": null
+      "fwd20": -0.23189730557864563
     },
     {
       "date": "2026-10-30",
@@ -163,7 +131,7 @@
       "rule": "MENTION_SPIKE",
       "flag": "WATCH",
       "fwd5": 0.0484959280196432,
-      "fwd20": null
+      "fwd20": 0.08650793236633603
     },
     {
       "date": "2026-10-30",
@@ -171,7 +139,7 @@
       "rule": "DIVERGENCE_LONG",
       "flag": "LONG",
       "fwd5": 0.023693560767834687,
-      "fwd20": null
+      "fwd20": 0.053922873318461795
     },
     {
       "date": "2026-10-30",
@@ -179,7 +147,7 @@
       "rule": "BULLISH_SHIFT",
       "flag": "LONG",
       "fwd5": -0.0022388459208031453,
-      "fwd20": null
+      "fwd20": -0.01483988053849028
     },
     {
       "date": "2026-10-30",
@@ -187,7 +155,7 @@
       "rule": "BEARISH_SHIFT",
       "flag": "SHORT",
       "fwd5": 0.030796186271624948,
-      "fwd20": null
+      "fwd20": 0.06621578076750212
     },
     {
       "date": "2026-10-30",
@@ -195,7 +163,7 @@
       "rule": "MENTION_SPIKE",
       "flag": "WATCH",
       "fwd5": 0.035387547474509895,
-      "fwd20": null
+      "fwd20": 0.057171844961814156
     },
     {
       "date": "2026-10-30",
@@ -203,7 +171,7 @@
       "rule": "MENTION_SPIKE",
       "flag": "WATCH",
       "fwd5": 0.06377207562075549,
-      "fwd20": null
+      "fwd20": 0.07235893722904518
     },
     {
       "date": "2026-10-30",
@@ -211,7 +179,7 @@
       "rule": "BEARISH_SHIFT",
       "flag": "SHORT",
       "fwd5": 0.06377207562075549,
-      "fwd20": null
+      "fwd20": 0.07235893722904518
     },
     {
       "date": "2026-11-02",
@@ -1282,7 +1250,7 @@
       "ticker": "TSM",
       "rule": "DIVERGENCE_LONG",
       "flag": "LONG",
-      "fwd5": null,
+      "fwd5": -0.013841197182812737,
       "fwd20": null
     },
     {
@@ -1290,7 +1258,7 @@
       "ticker": "AMD",
       "rule": "DIVERGENCE_LONG",
       "flag": "LONG",
-      "fwd5": null,
+      "fwd5": -0.14954866533592426,
       "fwd20": null
     },
     {
@@ -1298,7 +1266,7 @@
       "ticker": "CBRS",
       "rule": "DIVERGENCE_LONG",
       "flag": "LONG",
-      "fwd5": null,
+      "fwd5": 0.06632522551640996,
       "fwd20": null
     },
     {
@@ -1306,7 +1274,7 @@
       "ticker": "NBIS",
       "rule": "BULLISH_SHIFT",
       "flag": "LONG",
-      "fwd5": null,
+      "fwd5": -0.0943621232999966,
       "fwd20": null
     },
     {
@@ -1314,7 +1282,7 @@
       "ticker": "NBIS",
       "rule": "DIVERGENCE_LONG",
       "flag": "LONG",
-      "fwd5": null,
+      "fwd5": -0.0943621232999966,
       "fwd20": null
     },
     {
@@ -1322,7 +1290,7 @@
       "ticker": "PANW",
       "rule": "BULLISH_SHIFT",
       "flag": "LONG",
-      "fwd5": null,
+      "fwd5": -0.003486026762993255,
       "fwd20": null
     },
     {
@@ -1330,7 +1298,7 @@
       "ticker": "TTWO",
       "rule": "BEARISH_SHIFT",
       "flag": "SHORT",
-      "fwd5": null,
+      "fwd5": 0.08598743830899092,
       "fwd20": null
     },
     {
@@ -1338,7 +1306,7 @@
       "ticker": "HD",
       "rule": "MENTION_SPIKE",
       "flag": "WATCH",
-      "fwd5": null,
+      "fwd5": 0.058259043470808125,
       "fwd20": null
     },
     {
@@ -1346,7 +1314,7 @@
       "ticker": "CEG",
       "rule": "DIVERGENCE_LONG",
       "flag": "LONG",
-      "fwd5": null,
+      "fwd5": -0.052849709268322,
       "fwd20": null
     },
     {
@@ -1354,7 +1322,7 @@
       "ticker": "ASML",
       "rule": "DIVERGENCE_LONG",
       "flag": "LONG",
-      "fwd5": null,
+      "fwd5": -0.023078938674494065,
       "fwd20": null
     },
     {
@@ -1362,7 +1330,7 @@
       "ticker": "BABA",
       "rule": "BULLISH_SHIFT",
       "flag": "LONG",
-      "fwd5": null,
+      "fwd5": 0.023222339803756986,
       "fwd20": null
     },
     {
@@ -1370,7 +1338,7 @@
       "ticker": "BABA",
       "rule": "DIVERGENCE_LONG",
       "flag": "LONG",
-      "fwd5": null,
+      "fwd5": 0.023222339803756986,
       "fwd20": null
     },
     {
@@ -1378,7 +1346,7 @@
       "ticker": "MU",
       "rule": "DIVERGENCE_LONG",
       "flag": "LONG",
-      "fwd5": null,
+      "fwd5": 0.09889794665993623,
       "fwd20": null
     },
     {
@@ -1386,7 +1354,7 @@
       "ticker": "CAT",
       "rule": "DIVERGENCE_LONG",
       "flag": "LONG",
-      "fwd5": null,
+      "fwd5": 0.058632946336400815,
       "fwd20": null
     },
     {
@@ -1394,7 +1362,7 @@
       "ticker": "TGT",
       "rule": "MENTION_SPIKE",
       "flag": "WATCH",
-      "fwd5": null,
+      "fwd5": -0.03137926642626665,
       "fwd20": null
     },
     {
@@ -1402,7 +1370,7 @@
       "ticker": "MA",
       "rule": "MENTION_SPIKE",
       "flag": "WATCH",
-      "fwd5": null,
+      "fwd5": -0.001465082452662081,
       "fwd20": null
     },
     {
@@ -1410,7 +1378,7 @@
       "ticker": "SPCX",
       "rule": "MENTION_SPIKE",
       "flag": "WATCH",
-      "fwd5": null,
+      "fwd5": 0.016775208689805865,
       "fwd20": null
     },
     {
@@ -1418,7 +1386,7 @@
       "ticker": "CRM",
       "rule": "BEARISH_SHIFT",
       "flag": "SHORT",
-      "fwd5": null,
+      "fwd5": 0.009146651814182949,
       "fwd20": null
     },
     {
@@ -1426,7 +1394,7 @@
       "ticker": "KO",
       "rule": "MENTION_SPIKE",
       "flag": "WATCH",
-      "fwd5": null,
+      "fwd5": -0.07332132810294811,
       "fwd20": null
     },
     {
@@ -1434,7 +1402,7 @@
       "ticker": "COST",
       "rule": "BEARISH_SHIFT",
       "flag": "SHORT",
-      "fwd5": null,
+      "fwd5": -0.08283752847048054,
       "fwd20": null
     },
     {
@@ -1442,7 +1410,7 @@
       "ticker": "SMCI",
       "rule": "BEARISH_SHIFT",
       "flag": "SHORT",
-      "fwd5": null,
+      "fwd5": 0.03588790205744319,
       "fwd20": null
     },
     {
@@ -1604,74 +1572,106 @@
       "flag": "LONG",
       "fwd5": null,
       "fwd20": null
+    },
+    {
+      "date": "2026-11-27",
+      "ticker": "ACHR",
+      "rule": "DIVERGENCE_SHORT",
+      "flag": "SHORT",
+      "fwd5": null,
+      "fwd20": null
+    },
+    {
+      "date": "2026-11-27",
+      "ticker": "DKNG",
+      "rule": "DIVERGENCE_SHORT",
+      "flag": "SHORT",
+      "fwd5": null,
+      "fwd20": null
+    },
+    {
+      "date": "2026-11-30",
+      "ticker": "DELL",
+      "rule": "BULLISH_SHIFT",
+      "flag": "LONG",
+      "fwd5": null,
+      "fwd20": null
+    },
+    {
+      "date": "2026-11-30",
+      "ticker": "HPE",
+      "rule": "DIVERGENCE_LONG",
+      "flag": "LONG",
+      "fwd5": null,
+      "fwd20": null
     }
   ],
   "byRule": [
     {
       "name": "MENTION_SPIKE",
       "events": 113,
-      "measured": 40,
-      "hitRate20": 0.35,
-      "avgExcess5": -0.030068652075788717,
-      "avgExcess20": -0.06437637606071853
+      "measured": 53,
+      "hitRate20": 0.434,
+      "avgExcess5": -0.024805591381399802,
+      "avgExcess20": -0.055582420671189195
     },
     {
       "name": "DIVERGENCE_LONG",
-      "events": 67,
-      "measured": 9,
-      "hitRate20": 0.222,
-      "avgExcess5": -0.042862912950091876,
-      "avgExcess20": -0.03529520430903251
+      "events": 68,
+      "measured": 12,
+      "hitRate20": 0.25,
+      "avgExcess5": -0.05982953434306774,
+      "avgExcess20": -0.04590375873557354
     },
     {
       "name": "BEARISH_SHIFT",
       "events": 43,
-      "measured": 8,
-      "hitRate20": 0.75,
-      "avgExcess5": -0.02793626918205247,
-      "avgExcess20": -0.05117995761850194
+      "measured": 11,
+      "hitRate20": 0.636,
+      "avgExcess5": -0.014701714595135423,
+      "avgExcess20": -0.027241156938379262
     },
     {
       "name": "BULLISH_SHIFT",
-      "events": 36,
-      "measured": 6,
-      "hitRate20": 0.5,
-      "avgExcess5": -0.013963276889847331,
-      "avgExcess20": -0.08183079976069611
+      "events": 37,
+      "measured": 10,
+      "hitRate20": 0.4,
+      "avgExcess5": -0.06789867108422386,
+      "avgExcess20": -0.09900846260642959
     },
     {
       "name": "DIVERGENCE_SHORT",
-      "events": 3,
-      "measured": 0,
-      "hitRate20": null,
-      "avgExcess5": null,
-      "avgExcess20": null
+      "events": 5,
+      "measured": 2,
+      "hitRate20": 1,
+      "avgExcess5": -0.17885112315682367,
+      "avgExcess20": -0.2571362046736923
     }
   ],
   "byFlag": [
     {
       "name": "WATCH",
       "events": 113,
-      "measured": 40,
-      "hitRate20": 0.35,
-      "avgExcess5": -0.030068652075788717,
-      "avgExcess20": -0.06437637606071853
+      "measured": 53,
+      "hitRate20": 0.434,
+      "avgExcess5": -0.024805591381399802,
+      "avgExcess20": -0.055582420671189195
     },
     {
       "name": "LONG",
-      "events": 103,
-      "measured": 15,
-      "hitRate20": 0.333,
-      "avgExcess5": -0.031303058525994056,
-      "avgExcess20": -0.05390944248969795
+      "events": 105,
+      "measured": 22,
+      "hitRate20": 0.318,
+      "avgExcess5": -0.06349732377086598,
+      "avgExcess20": -0.07004226049505355
     },
     {
       "name": "SHORT",
-      "events": 46,
-      "measured": 8,
-      "hitRate20": 0.75,
-      "avgExcess5": -0.02793626918205247,
-      "avgExcess20": -0.05117995761850194
+      "events": 48,
+      "measured": 13,
+      "hitRate20": 0.692,
+      "avgExcess5": -0.03995546975847208,
+      "avgExcess20": -0.06260962582073512
     }
   ]
 }

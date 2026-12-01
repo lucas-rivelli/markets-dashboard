@@ -2,6 +2,52 @@
   "schema_version": 1,
   "alerts": [
     {
+      "id": "3e59256ad9a12021",
+      "ticker": "OKLO",
+      "rule": "DIVERGENCE_SHORT",
+      "ruleLabel": "Bearish divergence (research down, price leading)",
+      "flag": "SHORT",
+      "firedAt": "2026-12-01T13:46:50.837Z",
+      "firedDate": "2026-12-01",
+      "metrics": {
+        "mentionsRecent": 1,
+        "spikeRatio": 0.857,
+        "sentRecent": -0.5,
+        "sentShift": -0.455,
+        "retRecent": 0.1271,
+        "excessRecent": 0.1074,
+        "score": -0.3466
+      },
+      "topItems": [
+        "https://www.fool.com/investing/2026/11/24/1-reason-i-haven-t-bought-oklo-stock-and-probably-never-will/?.tsrc=rss",
+        "https://finance.yahoo.com/energy/articles/centrus-energy-leu-lands-multiyear-061743445.html?.tsrc=rss",
+        "https://www.tikr.com/blog/nuscale-just-hit-a-new-52-week-low-after-losing-26-in-a-week-is-the-selling-overdone?ref=yahoofinance&tlnk=yf-261108-fj48xrfp&.tsrc=rss"
+      ]
+    },
+    {
+      "id": "0ef3fada15091a98",
+      "ticker": "DKNG",
+      "rule": "DIVERGENCE_SHORT",
+      "ruleLabel": "Bearish divergence (research down, price leading)",
+      "flag": "SHORT",
+      "firedAt": "2026-12-01T13:46:50.834Z",
+      "firedDate": "2026-12-01",
+      "metrics": {
+        "mentionsRecent": 1,
+        "spikeRatio": 1.429,
+        "sentRecent": -0.45,
+        "sentShift": 0.119,
+        "retRecent": 0.1068,
+        "excessRecent": 0.0871,
+        "score": -0.3119
+      },
+      "topItems": [
+        "https://finance.yahoo.com/markets/stocks/articles/outlook-cut-might-change-case-001554237.html?.tsrc=rss",
+        "https://finance.yahoo.com/markets/stocks/articles/draftkings-predictions-bet-bulls-reeling-143010643.html?.tsrc=rss",
+        "https://www.barchart.com/story/news/8742534/analysts-are-turning-bearish-on-draftkings-stock-here-s-why?.tsrc=rss"
+      ]
+    },
+    {
       "id": "95996805dbf5adab",
       "ticker": "DKNG",
       "rule": "DIVERGENCE_SHORT",
