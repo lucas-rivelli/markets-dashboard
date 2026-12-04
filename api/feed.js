@@ -107,6 +107,18 @@ const BASE_SOURCES = [
     rss: "https://hatedmoats.substack.com/feed",
   },
   {
+    name: "Al Smallwood",
+    category: "Substack",
+    site: "https://substack.com/@theagenticanalyst",
+    rss: "https://theagenticanalyst.substack.com/feed",
+  },
+  {
+    name: "madis99",
+    category: "Substack",
+    site: "https://substack.com/@madis99",
+    rss: "https://madishahn.substack.com/feed",
+  },
+  {
     name: "Works in Progress",
     category: "Substack",
     site: "https://www.worksinprogress.news",
