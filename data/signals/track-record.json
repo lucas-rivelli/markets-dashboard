@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-02T12:16:13.723Z",
+  "generatedAt": "2026-12-04T08:51:03.754Z",
   "label": "Small-sample, in-sample check — not a backtest of a tradable strategy. No costs, no position sizing; mention history only exists where feeds published.",
   "replayFrom": "2024-10-21",
-  "replayTo": "2026-12-01",
+  "replayTo": "2026-12-03",
   "windowDays": 37,
   "events": [
     {
@@ -307,7 +307,7 @@
       "rule": "DIVERGENCE_LONG",
       "flag": "LONG",
       "fwd5": 0.07057605668071676,
-      "fwd20": null
+      "fwd20": -0.033505856156219926
     },
     {
       "date": "2026-11-03",
@@ -315,7 +315,7 @@
       "rule": "DIVERGENCE_LONG",
       "flag": "LONG",
       "fwd5": -0.014680754129343554,
-      "fwd20": null
+      "fwd20": -0.0639272276789351
     },
     {
       "date": "2026-11-03",
@@ -323,7 +323,7 @@
       "rule": "BULLISH_SHIFT",
       "flag": "LONG",
       "fwd5": -0.1302614013586041,
-      "fwd20": null
+      "fwd20": -0.3095641433192755
     },
     {
       "date": "2026-11-03",
@@ -331,7 +331,7 @@
       "rule": "DIVERGENCE_LONG",
       "flag": "LONG",
       "fwd5": -0.1302614013586041,
-      "fwd20": null
+      "fwd20": -0.3095641433192755
     },
     {
       "date": "2026-11-03",
@@ -339,7 +339,7 @@
       "rule": "BULLISH_SHIFT",
       "flag": "LONG",
       "fwd5": -0.17537127299598976,
-      "fwd20": null
+      "fwd20": -0.10495548119308273
     },
     {
       "date": "2026-11-03",
@@ -347,7 +347,7 @@
       "rule": "MENTION_SPIKE",
       "flag": "WATCH",
       "fwd5": -0.108813600243574,
-      "fwd20": null
+      "fwd20": -0.16455655847459916
     },
     {
       "date": "2026-11-03",
@@ -355,7 +355,7 @@
       "rule": "MENTION_SPIKE",
       "flag": "WATCH",
       "fwd5": -0.01797951132092168,
-      "fwd20": null
+      "fwd20": -0.15776033887175311
     },
     {
       "date": "2026-11-03",
@@ -363,7 +363,7 @@
       "rule": "BEARISH_SHIFT",
       "flag": "SHORT",
       "fwd5": 0.0034355625000235257,
-      "fwd20": null
+      "fwd20": -0.04770297075230656
     },
     {
       "date": "2026-11-04",
@@ -371,7 +371,7 @@
       "rule": "DIVERGENCE_LONG",
       "flag": "LONG",
       "fwd5": 0.06977761590383913,
-      "fwd20": null
+      "fwd20": 0.09317876238419809
     },
     {
       "date": "2026-11-04",
@@ -379,7 +379,7 @@
       "rule": "DIVERGENCE_LONG",
       "flag": "LONG",
       "fwd5": 0.013799124604556456,
-      "fwd20": null
+      "fwd20": 0.0359837439802283
     },
     {
       "date": "2026-11-04",
@@ -387,7 +387,7 @@
       "rule": "BULLISH_SHIFT",
       "flag": "LONG",
       "fwd5": 0.0431295258736083,
-      "fwd20": null
+      "fwd20": 0.013519430242105446
     },
     {
       "date": "2026-11-04",
@@ -395,7 +395,7 @@
       "rule": "DIVERGENCE_LONG",
       "flag": "LONG",
       "fwd5": 0.07864686562765699,
-      "fwd20": null
+      "fwd20": -0.03251119024683835
     },
     {
       "date": "2026-11-04",
@@ -403,7 +403,7 @@
       "rule": "MENTION_SPIKE",
       "flag": "WATCH",
       "fwd5": -0.016712902997434997,
-      "fwd20": null
+      "fwd20": 0.021807642876884525
     },
     {
       "date": "2026-11-04",
@@ -411,7 +411,7 @@
       "rule": "BULLISH_SHIFT",
       "flag": "LONG",
       "fwd5": -0.016712902997434997,
-      "fwd20": null
+      "fwd20": 0.021807642876884525
     },
     {
       "date": "2026-11-04",
@@ -419,7 +419,7 @@
       "rule": "BEARISH_SHIFT",
       "flag": "SHORT",
       "fwd5": 0.020721686458577637,
-      "fwd20": null
+      "fwd20": -0.028802299057547165
     },
     {
       "date": "2026-11-05",
@@ -1490,7 +1490,7 @@
       "ticker": "ASML",
       "rule": "MENTION_SPIKE",
       "flag": "WATCH",
-      "fwd5": null,
+      "fwd5": -0.04635605671529297,
       "fwd20": null
     },
     {
@@ -1498,7 +1498,7 @@
       "ticker": "MU",
       "rule": "DIVERGENCE_LONG",
       "flag": "LONG",
-      "fwd5": null,
+      "fwd5": 0.11452395987048125,
       "fwd20": null
     },
     {
@@ -1506,7 +1506,7 @@
       "ticker": "HPE",
       "rule": "MENTION_SPIKE",
       "flag": "WATCH",
-      "fwd5": null,
+      "fwd5": 0.11986173442086812,
       "fwd20": null
     },
     {
@@ -1514,7 +1514,7 @@
       "ticker": "HPE",
       "rule": "DIVERGENCE_LONG",
       "flag": "LONG",
-      "fwd5": null,
+      "fwd5": 0.11986173442086812,
       "fwd20": null
     },
     {
@@ -1522,7 +1522,7 @@
       "ticker": "CRDO",
       "rule": "DIVERGENCE_LONG",
       "flag": "LONG",
-      "fwd5": null,
+      "fwd5": 0.033683162292806657,
       "fwd20": null
     },
     {
@@ -1530,7 +1530,7 @@
       "ticker": "INTC",
       "rule": "BULLISH_SHIFT",
       "flag": "LONG",
-      "fwd5": null,
+      "fwd5": 0.07607837326954847,
       "fwd20": null
     },
     {
@@ -1538,7 +1538,7 @@
       "ticker": "DELL",
       "rule": "MENTION_SPIKE",
       "flag": "WATCH",
-      "fwd5": null,
+      "fwd5": 0.18159371241566635,
       "fwd20": null
     },
     {
@@ -1546,7 +1546,7 @@
       "ticker": "NFLX",
       "rule": "MENTION_SPIKE",
       "flag": "WATCH",
-      "fwd5": null,
+      "fwd5": -0.025138075217899347,
       "fwd20": null
     },
     {
@@ -1554,7 +1554,7 @@
       "ticker": "APLD",
       "rule": "DIVERGENCE_LONG",
       "flag": "LONG",
-      "fwd5": null,
+      "fwd5": 0.28433784126981987,
       "fwd20": null
     },
     {
@@ -1562,7 +1562,7 @@
       "ticker": "CRWD",
       "rule": "DIVERGENCE_LONG",
       "flag": "LONG",
-      "fwd5": null,
+      "fwd5": 0.26638843651601407,
       "fwd20": null
     },
     {
@@ -1610,34 +1610,34 @@
     {
       "name": "MENTION_SPIKE",
       "events": 113,
-      "measured": 57,
-      "hitRate20": 0.439,
-      "avgExcess5": -0.02298067599088046,
-      "avgExcess20": -0.052264892233816994
+      "measured": 60,
+      "hitRate20": 0.433,
+      "avgExcess5": -0.024223409100701955,
+      "avgExcess20": -0.05466013519661727
     },
     {
       "name": "DIVERGENCE_LONG",
       "events": 68,
-      "measured": 15,
-      "hitRate20": 0.267,
-      "avgExcess5": -0.04914943344959697,
-      "avgExcess20": -0.038292110728502894
+      "measured": 21,
+      "hitRate20": 0.286,
+      "avgExcess5": -0.030923047353101564,
+      "avgExcess20": -0.04212988437925647
     },
     {
       "name": "BEARISH_SHIFT",
       "events": 43,
-      "measured": 19,
-      "hitRate20": 0.684,
-      "avgExcess5": -0.014233765124705328,
-      "avgExcess20": -0.0379330979978028
+      "measured": 21,
+      "hitRate20": 0.714,
+      "avgExcess5": -0.011727823257657147,
+      "avgExcess20": -0.03796353008419556
     },
     {
       "name": "BULLISH_SHIFT",
       "events": 37,
-      "measured": 11,
-      "hitRate20": 0.364,
-      "avgExcess5": -0.06580279698167885,
-      "avgExcess20": -0.09804417315568119
+      "measured": 15,
+      "hitRate20": 0.4,
+      "avgExcess5": -0.06686978788512586,
+      "avgExcess20": -0.09717856374039074
     },
     {
       "name": "DIVERGENCE_SHORT",
@@ -1652,26 +1652,26 @@
     {
       "name": "WATCH",
       "events": 113,
-      "measured": 57,
-      "hitRate20": 0.439,
-      "avgExcess5": -0.02298067599088046,
-      "avgExcess20": -0.052264892233816994
+      "measured": 60,
+      "hitRate20": 0.433,
+      "avgExcess5": -0.024223409100701955,
+      "avgExcess20": -0.05466013519661727
     },
     {
       "name": "LONG",
       "events": 105,
-      "measured": 26,
-      "hitRate20": 0.308,
-      "avgExcess5": -0.056195087251631616,
-      "avgExcess20": -0.0635718294476937
+      "measured": 36,
+      "hitRate20": 0.333,
+      "avgExcess5": -0.045900855908111694,
+      "avgExcess20": -0.06506683411306241
     },
     {
       "name": "SHORT",
       "events": 49,
-      "measured": 21,
-      "hitRate20": 0.714,
-      "avgExcess5": -0.029911608746811837,
-      "avgExcess20": -0.05880958434788752
+      "measured": 23,
+      "hitRate20": 0.739,
+      "avgExcess5": -0.026260284118454234,
+      "avgExcess20": -0.057022023526760515
     }
   ]
 }
