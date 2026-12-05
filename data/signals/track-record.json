@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-05T00:35:18.871Z",
+  "generatedAt": "2026-12-05T08:23:08.837Z",
   "label": "Small-sample, in-sample check — not a backtest of a tradable strategy. No costs, no position sizing; mention history only exists where feeds published.",
   "replayFrom": "2024-10-21",
-  "replayTo": "2026-12-03",
+  "replayTo": "2026-12-04",
   "windowDays": 37,
   "events": [
     {
@@ -427,7 +427,7 @@
       "rule": "BULLISH_SHIFT",
       "flag": "LONG",
       "fwd5": -0.06738476476922561,
-      "fwd20": null
+      "fwd20": -0.04858842903415139
     },
     {
       "date": "2026-11-05",
@@ -435,7 +435,7 @@
       "rule": "DIVERGENCE_LONG",
       "flag": "LONG",
       "fwd5": 0.13830993629093125,
-      "fwd20": null
+      "fwd20": 0.12744042436034886
     },
     {
       "date": "2026-11-05",
@@ -443,7 +443,7 @@
       "rule": "DIVERGENCE_LONG",
       "flag": "LONG",
       "fwd5": 0.08595718279274234,
-      "fwd20": null
+      "fwd20": -0.11990284519742955
     },
     {
       "date": "2026-11-05",
@@ -451,7 +451,7 @@
       "rule": "DIVERGENCE_LONG",
       "flag": "LONG",
       "fwd5": 0.025427467030468387,
-      "fwd20": null
+      "fwd20": 0.23742116582374218
     },
     {
       "date": "2026-11-05",
@@ -459,7 +459,7 @@
       "rule": "MENTION_SPIKE",
       "flag": "WATCH",
       "fwd5": -0.02796256883267012,
-      "fwd20": null
+      "fwd20": -0.05464290318856779
     },
     {
       "date": "2026-11-05",
@@ -467,7 +467,7 @@
       "rule": "MENTION_SPIKE",
       "flag": "WATCH",
       "fwd5": 0.0018856404763625267,
-      "fwd20": null
+      "fwd20": 0.03434069138382512
     },
     {
       "date": "2026-11-05",
@@ -475,7 +475,7 @@
       "rule": "BEARISH_SHIFT",
       "flag": "SHORT",
       "fwd5": 0.1533103957918558,
-      "fwd20": null
+      "fwd20": 0.09051228899974517
     },
     {
       "date": "2026-11-05",
@@ -483,7 +483,7 @@
       "rule": "MENTION_SPIKE",
       "flag": "WATCH",
       "fwd5": 0.004854052054068303,
-      "fwd20": null
+      "fwd20": -0.11230814131671374
     },
     {
       "date": "2026-11-05",
@@ -491,7 +491,7 @@
       "rule": "MENTION_SPIKE",
       "flag": "WATCH",
       "fwd5": 0.003982973863765116,
-      "fwd20": null
+      "fwd20": -0.06202278466852096
     },
     {
       "date": "2026-11-05",
@@ -499,7 +499,7 @@
       "rule": "MENTION_SPIKE",
       "flag": "WATCH",
       "fwd5": 0.04751565338654151,
-      "fwd20": null
+      "fwd20": -0.19018192356380426
     },
     {
       "date": "2026-11-05",
@@ -507,7 +507,7 @@
       "rule": "BEARISH_SHIFT",
       "flag": "SHORT",
       "fwd5": 0.26347526058673654,
-      "fwd20": null
+      "fwd20": 0.10474237550612786
     },
     {
       "date": "2026-11-05",
@@ -515,7 +515,7 @@
       "rule": "MENTION_SPIKE",
       "flag": "WATCH",
       "fwd5": -0.0073655912537491375,
-      "fwd20": null
+      "fwd20": 0.061721965065385076
     },
     {
       "date": "2026-11-06",
@@ -1570,7 +1570,7 @@
       "ticker": "ACHR",
       "rule": "DIVERGENCE_SHORT",
       "flag": "SHORT",
-      "fwd5": null,
+      "fwd5": 0.0500189664770927,
       "fwd20": null
     },
     {
@@ -1578,7 +1578,7 @@
       "ticker": "DKNG",
       "rule": "DIVERGENCE_SHORT",
       "flag": "SHORT",
-      "fwd5": null,
+      "fwd5": -0.009204966945187243,
       "fwd20": null
     },
     {
@@ -1610,34 +1610,34 @@
     {
       "name": "MENTION_SPIKE",
       "events": 113,
-      "measured": 60,
-      "hitRate20": 0.433,
-      "avgExcess5": -0.024223409100701955,
-      "avgExcess20": -0.05466013519661727
+      "measured": 66,
+      "hitRate20": 0.424,
+      "avgExcess5": -0.021674157368906044,
+      "avgExcess20": -0.054586381940688364
     },
     {
       "name": "DIVERGENCE_LONG",
       "events": 68,
-      "measured": 21,
-      "hitRate20": 0.286,
-      "avgExcess5": -0.030923047353101564,
-      "avgExcess20": -0.04212988437925647
+      "measured": 24,
+      "hitRate20": 0.333,
+      "avgExcess5": -0.01665372534587462,
+      "avgExcess20": -0.026657034457405183
     },
     {
       "name": "BEARISH_SHIFT",
       "events": 43,
-      "measured": 21,
-      "hitRate20": 0.714,
-      "avgExcess5": -0.011727823257657147,
-      "avgExcess20": -0.03796353008419556
+      "measured": 23,
+      "hitRate20": 0.652,
+      "avgExcess5": 0.0074131029551214025,
+      "avgExcess20": -0.026173020315749296
     },
     {
       "name": "BULLISH_SHIFT",
       "events": 37,
-      "measured": 15,
-      "hitRate20": 0.4,
-      "avgExcess5": -0.06686978788512586,
-      "avgExcess20": -0.09717856374039074
+      "measured": 16,
+      "hitRate20": 0.375,
+      "avgExcess5": -0.0669019739403821,
+      "avgExcess20": -0.09414168032125078
     },
     {
       "name": "DIVERGENCE_SHORT",
@@ -1652,26 +1652,26 @@
     {
       "name": "WATCH",
       "events": 113,
-      "measured": 60,
-      "hitRate20": 0.433,
-      "avgExcess5": -0.024223409100701955,
-      "avgExcess20": -0.05466013519661727
+      "measured": 66,
+      "hitRate20": 0.424,
+      "avgExcess5": -0.021674157368906044,
+      "avgExcess20": -0.054586381940688364
     },
     {
       "name": "LONG",
       "events": 105,
-      "measured": 36,
-      "hitRate20": 0.333,
-      "avgExcess5": -0.045900855908111694,
-      "avgExcess20": -0.06506683411306241
+      "measured": 40,
+      "hitRate20": 0.35,
+      "avgExcess5": -0.03675302478367762,
+      "avgExcess20": -0.05365089280294342
     },
     {
       "name": "SHORT",
       "events": 49,
-      "measured": 23,
-      "hitRate20": 0.739,
-      "avgExcess5": -0.026260284118454234,
-      "avgExcess20": -0.057022023526760515
+      "measured": 25,
+      "hitRate20": 0.68,
+      "avgExcess5": -0.007488035133834203,
+      "avgExcess20": -0.04465007506438475
     }
   ]
 }
