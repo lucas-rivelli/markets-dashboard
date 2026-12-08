@@ -1546,8 +1546,13 @@
     await pushWorkspaceState({ keepalive: true });
   }
 
+  let workspacePushQueued = false;
   async function pushWorkspaceState({ force = false, retryAuth = true, keepalive = false } = {}) {
-    if (workspaceSyncing) return;
+    // Never drop edits while a sync is in flight — queue one follow-up push.
+    if (workspaceSyncing) {
+      workspacePushQueued = true;
+      return;
+    }
     workspaceSyncing = true;
     try {
       const snap = snapshotPendingSync();
@@ -1578,6 +1583,12 @@
       console.warn("Workspace sync failed:", err.message);
     } finally {
       workspaceSyncing = false;
+      if (workspacePushQueued) {
+        workspacePushQueued = false;
+        if (pendingHasChanges()) {
+          pushWorkspaceState({ force: false, retryAuth, keepalive: false });
+        }
+      }
     }
   }
 
@@ -4888,6 +4899,17 @@
   function loadFeedSnapshot() {
     const snap = readJSON(FEED_SNAPSHOT_KEY, null);
     if (!snap?.items?.length) return false;
+    // Old snapshots embedded full Substack HTML (~4MB) and froze the UI.
+    // Drop them so the slim feed can replace localStorage on the next load.
+    try {
+      if (JSON.stringify(snap).length > 1500000) {
+        jsonCache.delete(FEED_SNAPSHOT_KEY);
+        try { localStorage.removeItem(FEED_SNAPSHOT_KEY); } catch (_) {}
+        return false;
+      }
+    } catch (_) {
+      return false;
+    }
     applyFeedData(snap, { fromSnapshot: true });
     return true;
   }

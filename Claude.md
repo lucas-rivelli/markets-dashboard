@@ -53,7 +53,7 @@ On a new phone/computer, open the site and enter the **device password** (`SAVE_
 
 **Folders:** Folders are hierarchical paths stored as strings in `markets_folders` / workspace `folders`, e.g. `Macro/Rates`. Item assignments in `markets_item_folders` use the same full path. Creating `Parent/Child` auto-creates ancestors. Rename, move, and exclude actions must update descendant folder paths and all item assignments, so editing a mistaken parent folder behaves like email folders/subfolders. The folder manager can move a folder to top level or under another non-descendant folder. The item folder picker is also a move action: choosing a folder replaces the item's current folder location; `Move to Inbox` clears folder assignment.
 
-**Reader embeds:** `renderReader()` embeds YouTube via `youtube-nocookie`, Spotify via `open.spotify.com/embed`, and X/Twitter status URLs via `platform.twitter.com/widgets.js`. Substack feed items and **Writing** items may include sanitized `contentHtml`; render that inline instead of falling back to preview text. Keep folder/tag rail free of instructional hint copy.
+**Reader embeds:** `renderReader()` embeds YouTube via `youtube-nocookie`, Spotify via `open.spotify.com/embed`, and X/Twitter status URLs via `platform.twitter.com/widgets.js`. **Writing** items include sanitized `contentHtml` inline. Substack bodies are **not** shipped in `/api/feed` (they bloated the payload to ~4MB and froze Inbox/Trash/folder actions) — Substack uses snippet + Open original; `hasContentHtml` may still be set. Keep folder/tag rail free of instructional hint copy.
 
 **Highlights:** Highlighting is contextual, not a fixed reader action button. Select text inside `.reader-body` and show a small `.reader-selection-toolbar` above the selection with `Highlight`; clicking an existing `.reader-highlight-mark` shows `Remove highlight`. Save quotes into `markets_item_highlights` / workspace `item_highlights`. Saved highlights render under the article and matching text is marked when possible. Highlight entries are `{ id, text, created_at }` by item key.
 
@@ -124,7 +124,7 @@ All reads/writes go through `readJSON`/`writeJSON` in `index.html`, which keep a
 ## API surface (frontend uses)
 
 - `GET /api/feed` — merged timeline (+ `?fresh=1` force)
-  - Substack and Writing items can include sanitized `contentHtml` for inline reading.
+  - Writing items include sanitized `contentHtml`; Substack is snippet-only in the feed payload.
 - `POST /api/manual-link` — add one-off links to `data/manual-links.json`, then merged into `/api/feed`
 - `GET|POST /api/unlock` — device password gate (`SAVE_SECRET`); GET reports whether a password is required
 - `GET|POST|DELETE /api/writing` — list / upsert / delete personal writings in `data/writings.json`, then merged into `/api/feed`
