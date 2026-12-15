@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "id": "0c4e7564d6dcbb829a1c57368681acfbf0e229524e7a2a7b4ac95969888e63b3",
+  "status": "saved",
+  "title": "Language models trained to forecast can generate alpha We trained a 320B open weight model on forecasting It got a …",
+  "url": "https://x.com/GuangyuRobert/status/2132532609381175735",
+  "source": "X Bookmarks",
+  "category": "Bookmarks",
+  "date": "2026-12-14T17:46:09.000Z",
+  "saved_at": "2026-12-15T13:42:28.079Z",
+  "themes": [],
+  "tickers": [],
+  "type": "bookmark",
+  "snippet": "Language models trained to forecast can generate alpha We trained a 320B open weight model on forecasting It got a lot better at forecasting, made more money in stock market backtest, and became …",
+  "folders": [
+    "Usage/Ai for Investing"
+  ],
+  "tags": [],
+  "highlights": [],
+  "content_html": "",
+  "content_kind": "note",
+  "content_text": "Language models trained to forecast can generate alpha We trained a 320B open weight model on forecasting It got a lot better at forecasting, made more money in stock market backtest, and became more contrarian We trained the model with reinforcement learning on catalyst forecasting We then backtested it in the stock market across 300+ stocks over two 13-week periods covering different market regimes Its alpha over 13-week periods went from near 0 to 1.08%, close to Opus 5.5 level The model was trained on just ~1000 catalysts, stock-moving company events like earnings results and guidance revisions Its forecasts got more accurate, and those better forecasts made more alpha Surprisingly, the model learned to make more accurate contrarian forecasts Frontier models like GPT Astra 6.3 and Claude Fable 5.2 tend to make similar forecasts Whereas the trained model more often disagrees with them and ends up right It actually made all its alpha from contrarian positions This work benchmarked 38k LLM stock picks: 6 runs/model x 10 models x 320 stocks x 2 periods See full paper and all model stock picks: https://fundamentalresearchlabs.com/research/catalyst-forecast-training",
+  "content_meta": {
+    "platform": "x",
+    "tweet_id": "2132532609381175735",
+    "thread_length": 1,
+    "is_note_tweet": true,
+    "enriched_at": "2026-12-15T13:42:28.079Z"
+  }
+}
