@@ -119,6 +119,12 @@ const BASE_SOURCES = [
     rss: "https://madishahn.substack.com/feed",
   },
   {
+    name: "Derek Thompson",
+    category: "Substack",
+    site: "https://www.derekthompson.org",
+    rss: "https://www.derekthompson.org/feed",
+  },
+  {
     name: "Works in Progress",
     category: "Substack",
     site: "https://www.worksinprogress.news",
