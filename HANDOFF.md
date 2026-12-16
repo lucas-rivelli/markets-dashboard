@@ -118,7 +118,7 @@ vercel.json         → cron schedule: 0 12 * * * UTC (7 AM ET)
 | Verde Ações Mundi BRL | Letters | dynamic — Verde JSON adapter, fund 350136 |
 | Verde Ações Brasil | Letters | dynamic — Verde JSON adapter, fund 118 |
 | Fund letters | Letters | dynamic — `data/fund-letters-config.json` + `data/fund-letters-cache.json` |
-| Value Investors Club | Investing | dynamic — `lib/vic.js` + `data/vic-cache.json` |
+| Value Investors Club | Investing | dynamic — newest day + filed ideas (`lib/vic.js` + `data/vic-cache.json`) |
 | Spotify Podcasts | Spotify | dynamic — Spotify Web API |
 | X Bookmarks | Bookmarks | dynamic — data/bookmarks.json |
 | Saved Links | Bookmarks/auto | dynamic — in-app Add link → data/manual-links.json |

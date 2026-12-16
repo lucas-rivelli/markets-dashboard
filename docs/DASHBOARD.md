@@ -61,6 +61,7 @@ One `/api/feed` response merges:
 |--------|----------------|
 | **RSS** | Substacks, blogs, YouTube channels in `api/feed.js` |
 | **Spotify** | Recent saved-show episodes, plus ones you filed (sticky; not full archives) |
+| **Value Investors Club** | Newest day’s ideas, plus VIC pitches you filed (they stay in folders after login) |
 | **X bookmarks** | Synced from Mac via birdclaw → `data/bookmarks.json` |
 | **Fund letters** | Config in `data/fund-letters-config.json`; daily cache, not scraped on each request |
 | **Manual links** | One-off URLs you add in the UI (articles, videos, podcasts) |
